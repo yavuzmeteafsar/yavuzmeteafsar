@@ -17,8 +17,8 @@ Computer Engineering student at İzmir University of Economics (3rd year), focus
 ## 🤝 Open Source Contributions
 
 - **[Filee](https://github.com/KnifeLemon/Filee)**: regular contributions to the cross-platform conversion engine behind Molt, e.g. JSON event streaming for the CLI
+- **[IEUStudia](https://github.com/mirzaisi/IEUStudia)**: study app for IEU students. [6 merged PRs](https://github.com/mirzaisi/IEUStudia/pulls?q=is%3Apr+author%3Ayavuzmeteafsar+is%3Amerged): macOS support (runs from source on Apple Silicon & Intel, Keychain-backed sign-in), numeric verification of worked examples with numcheck, PDF font and Turkish character tests, and bilingual output for quizzes, flashcards and export covers. Also proposed the contribution roadmap ([#5](https://github.com/mirzaisi/IEUStudia/issues/5), [#12](https://github.com/mirzaisi/IEUStudia/issues/12)).
 - **[Vorssaint](https://github.com/vorssaint/vorssaint-utils)**: implemented an opt-in "Dim the picture" mode for external displays over DDC ([#3837](https://github.com/vorssaint/vorssaint-utils/pull/3837), merged)
-- **[IEUStudia](https://github.com/mirzaisi/IEUStudia)**: study app for IEU students
 - **[cobanov/instagram](https://github.com/cobanov/instagram)**: [Add Chrome extension wrapper](https://github.com/cobanov/instagram/pull/6), merged; added as a contributor
 
 ## 💼 Experience

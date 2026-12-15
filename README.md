@@ -29,7 +29,7 @@ Computer vision: object detection and segmentation with YOLO.
 ## 🛠️ Tech Stack
 
 **Languages:** Python · Swift · Java · JavaScript  
-**Frameworks & Libraries:** Ultralytics YOLO · PyTorch · Flask · ReportLab · AppKit · JavaFX  
+**Frameworks & Libraries:** Ultralytics YOLO · PyTorch · Flask · ReportLab · SwiftUI · SpriteKit · AppKit · JavaFX  
 **Platforms:** macOS · iOS · iPadOS · Chrome Extensions (MV3) · Oracle Cloud · Linux  
 **Tools:** Docker · Caddy · WireGuard · GitHub Actions · Maven · Git
 

@@ -7,7 +7,7 @@ Computer Engineering student at İzmir University of Economics (3rd year), focus
 | Project | Description |
 |---|---|
 | [**Molt**](https://github.com/yavuzmeteafsar/molt-mac) | Native macOS file converter built with Swift/AppKit, powered by the Filee engine. Finder "Convert with Molt" action, TR/EN UI, Apple Silicon & Intel DMGs released via GitHub Actions. |
-| [**Shoalstrike**](https://github.com/yavuzmeteafsar/shoalstrike) | Colorful naval strategy game for Mac, iPad and iPhone, with sound effects and a light/dark "Sand and Sea" theme. Signed and notarized macOS DMG on [GitHub Releases](https://github.com/yavuzmeteafsar/shoalstrike/releases); coming soon to the App Store. |
+| [**Shoalstrike**](https://github.com/yavuzmeteafsar/shoalstrike) | Naval battle game for Mac, iPad and iPhone where every match is played on a new sea with islands and rocks. Built natively with SwiftUI and SpriteKit. Free on the [App Store](https://apps.apple.com/app/id6846792623); signed and notarized macOS DMG on [GitHub Releases](https://github.com/yavuzmeteafsar/shoalstrike/releases). |
 | [**Popup Arcade**](https://github.com/yavuzmeteafsar/popup-arcade) | Pixel-art mini game arcade that lives in a Chrome popup: Hopproo, Polyfall, Flagfield, Noughtline, Laneweave and Pingpix, with a new game every update. Manifest V3, published on the [Chrome Web Store](https://chromewebstore.google.com/detail/popup-arcade/eoaibbkajcpedainbccbnfngjofhlapk); iPhone & iPad app on the [App Store](https://apps.apple.com/app/popup-arcade/id6846833146). |
 | [**Self-Hosted WireGuard VPN**](https://github.com/yavuzmeteafsar/self-hosted-wireguard-dashboard) | Personal VPN on Oracle Cloud: wg-easy in Docker, token-protected Flask API behind Caddy HTTPS, web dashboard and a Chrome extension for server status. |
 | [**Lectoprint**](https://github.com/yavuzmeteafsar/lectoprint) | Claude skill that turns lecture slides into exam-ready study PDFs with a Python/ReportLab pipeline: full notes, quick review or question bank, in English, Turkish or hybrid. |
@@ -35,4 +35,4 @@ Computer vision: object detection and segmentation with YOLO.
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/yavuzmeteafsar/) · [Email](mailto:yavuzmeteafsar@icloud.com)
+[LinkedIn](https://www.linkedin.com/in/yavuzmeteafsar/) · [App Store](https://apps.apple.com/developer/yavuz-mete-afsar/id6846792625) · [Email](mailto:yavuzmeteafsar@icloud.com)

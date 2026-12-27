@@ -24,7 +24,7 @@ Computer Engineering student at İzmir University of Economics (3rd year), focus
 |---|---|
 | [**Social Media Downloader**](https://github.com/yavuzmeteafsar/social-media-downloader) | Lightweight Manifest V3 Chrome extension for downloading Instagram stories and TikTok videos. ZIP build on [GitHub Releases](https://github.com/yavuzmeteafsar/social-media-downloader/releases). |
 | [**Lecture Downloader**](https://github.com/yavuzmeteafsar/lecture-downloader) | Manifest V3 Chrome extension that saves the Panopto lecture recordings you can already watch: lecture video, camera or screen, one click each. ZIP build on [GitHub Releases](https://github.com/yavuzmeteafsar/lecture-downloader/releases). |
-| [**Transcript Saver**](https://github.com/yavuzmeteafsar/transcript-saver) | Chrome extension that saves the captions of the video you're watching as a timestamped TXT, SRT or VTT transcript. ZIP build on [GitHub Releases](https://github.com/yavuzmeteafsar/transcript-saver/releases). |
+| [**Transcript Saver**](https://github.com/yavuzmeteafsar/transcript-saver) | Chrome extension that saves the captions of the video you're watching as a timestamped TXT, SRT or VTT transcript. Published on the [Chrome Web Store](https://chromewebstore.google.com/detail/transcript-saver/lmbjoiinbdcdofpmpkmfidogooechpki); ZIP build on [GitHub Releases](https://github.com/yavuzmeteafsar/transcript-saver/releases). |
 
 ### 🤖 Claude Skills
 

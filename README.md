@@ -30,6 +30,7 @@ Computer Engineering student at İzmir University of Economics (3rd year), focus
 
 | Project | Description |
 |---|---|
+| [**Lectoprint Pro**](https://github.com/yavuzmeteafsar/lectoprint-pro) | Claude skill that turns course material into printable learning PDFs in two modes: Learning explains every topic with source definitions, plain-language explanations and solved questions; Recitation walks through homework and recitation questions step by step with the theory behind them and likely exam variants. English, hybrid TR+EN or Turkish. Skill ZIP on [GitHub Releases](https://github.com/yavuzmeteafsar/lectoprint-pro/releases). |
 | [**Lectoprint**](https://github.com/yavuzmeteafsar/lectoprint) | Claude skill that turns lecture slides into exam-ready study PDFs with a Python/ReportLab pipeline: full notes, quick review or question bank, in English, Turkish or hybrid. Skill ZIP on [GitHub Releases](https://github.com/yavuzmeteafsar/lectoprint/releases). |
 | [**plainspoken**](https://github.com/yavuzmeteafsar/plainspoken) | Agent skill that makes English and Turkish text read like a careful person wrote it, built on Wikipedia's "Signs of AI writing". Edit, review and write modes, plus a dependency-free Python checker script. Latest version on [GitHub Releases](https://github.com/yavuzmeteafsar/plainspoken/releases). |
 
